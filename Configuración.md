@@ -26,5 +26,5 @@ El juego empieza de forma sencilla:
 
 ¡Ya estáis dentro del entorno de desarrollo oficial, único e intransferible de TiendaAdormecida! Pero antes de empezar a aporrear el teclado... toca presentaros una herramienta fiel... a veces:
 
-* [Mi amigo Gulp y yo](https://github.com/mothcrown/TiendaAdormecida/wiki/Gulp
+* [Mi amigo Gulp y yo](https://github.com/mothcrown/TiendaAdormecida/wiki/Gulp)
 
