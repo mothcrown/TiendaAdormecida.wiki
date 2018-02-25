@@ -22,7 +22,7 @@ El juego empieza de forma sencilla:
   Ahora iros a por una magdalena o algo...
   Si todo sale bien ahora tendréis una carpeta llamada ```node_modules``` , pase lo que pase **NUNCA** miréis lo que pasa ahí adentro. Nunca. Ok? Ok!
 9. ???
-10 Profit!
+10. Profit!
 
 ¡Ya estáis dentro del entorno de desarrollo oficial, único e intransferible de TiendaAdormecida! Pero antes de empezar a aporrear el teclado... toca presentaros una herramienta fiel... a veces:
 
